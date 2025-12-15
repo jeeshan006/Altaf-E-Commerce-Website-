@@ -43,7 +43,7 @@ const About = () => {
       image: Digital_Creator,
     },
     {
-      name: 'Emma Williams',
+      name: 'AAAAAAAA',
       role: 'Head of Operations',
       image: 'https://images.pexels.com/photos/3756681/pexels-photo-3756681.jpeg?auto=compress&cs=tinysrgb&w=800',
     },
